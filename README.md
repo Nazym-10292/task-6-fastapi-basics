@@ -2,6 +2,8 @@
 
 API хранит оценки студентов и книги в обычных списках Python. Данные не сохраняются после перезапуска.
 
+Исходное задание: [Muhadev-dev/task-6-fastapi-basics](https://github.com/Muhadev-dev/task-6-fastapi-basics).
+
 **Технологии:** Python, FastAPI, Pydantic, Uvicorn.
 
 Создание и активация окружения:
